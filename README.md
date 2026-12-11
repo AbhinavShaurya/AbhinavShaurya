@@ -21,7 +21,7 @@ I enjoy building and understanding complex systems, particularly at the intersec
 
 Previously a Developer Relations Advocate at Vultr, where I published [hands-on cloud infrastructure guides](https://docs.vultr.com/author/abhinav-agarwal).
 
-**CNCF Kubestronaut** ·
+**Certifications** ·
 [CKA](https://www.credly.com/badges/1b4c704a-e0b4-4174-9037-4833ead4641a/public_url) ·
 [CKAD](https://www.credly.com/badges/6ad94630-db1c-4cb7-be2d-50b731296a3b/public_url) ·
 [CKS](https://www.credly.com/badges/b2d64766-ba21-4324-9b08-b91c2dae3953/public_url) ·
